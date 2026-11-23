@@ -1,0 +1,21 @@
+depto,area,sexo,edad,aestudio,ingreso_bs,horas,ingreso_hora,rasgo,n_metodos
+Potosí,Rural,Hombre,74,5,6.7,40,0,Ingreso muy bajo,3
+Chuquisaca,Rural,Hombre,83,3,11.7,54,0,Ingreso muy bajo,3
+Tarija,Rural,Hombre,52,6,7.5,48,0,Ingreso muy bajo,3
+Potosí,Urbana,Hombre,75,7,12.9,4,0.7,Ingreso muy bajo,3
+Santa Cruz,Rural,Mujer,29,9,115,105,0.3,Ingreso muy bajo,3
+Pando,Rural,Hombre,67,2,8.3,14,0.1,Ingreso muy bajo,3
+Potosí,Urbana,Hombre,70,5,10,30,0.1,Ingreso muy bajo,3
+Potosí,Rural,Mujer,61,4,8.3,20,0.1,Ingreso muy bajo,3
+Cochabamba,Urbana,Hombre,34,12,75064.9,16,1083.5,Ingreso muy alto,3
+La Paz,Urbana,Hombre,57,15,1730,144,2.8,Jornada excesiva,3
+Pando,Rural,Mujer,34,2,25,9,0.6,Ingreso muy bajo,3
+Tarija,Urbana,Hombre,41,5,2470.1,148,3.9,Jornada excesiva,3
+Potosí,Urbana,Hombre,52,12,82270,103,184.5,Ingreso muy alto,3
+Cochabamba,Urbana,Mujer,45,15,209,105,0.5,Jornada excesiva,3
+Santa Cruz,Urbana,Hombre,58,6,2234.3,144,3.6,Jornada excesiva,3
+La Paz,Urbana,Hombre,31,12,75017.2,40,433.1,Ingreso muy alto,3
+Oruro,Rural,Mujer,46,6,50,68,0.2,Ingreso muy bajo,3
+Cochabamba,Rural,Mujer,40,10,14.2,28,0.1,Ingreso muy bajo,3
+Tarija,Urbana,Hombre,25,17,100,41.25,0.6,Ingreso muy bajo,3
+Potosí,Rural,Mujer,57,0,140,105,0.3,Jornada excesiva,3

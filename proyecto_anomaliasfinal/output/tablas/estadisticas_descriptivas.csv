@@ -1,0 +1,6 @@
+variable,n,media,desv_est,mediana,q1,q3,minimo,maximo,asimetria,curtosis_exceso,atipicos_iqr,pct_atipicos_iqr
+Edad (años),16707,42.28,14.36,41,31,52,10,94,0.41,-0.48,31,0.19
+Años de estudio,16707,11.24,4.92,12,8,15,0,23,-0.52,-0.66,0,0
+Ingreso laboral (Bs/mes),16707,3329.36,3051.47,2706.25,1518.13,4190.72,6.67,82270,5.62,86.01,844,5.05
+log(Ingreso laboral),16707,7.77,0.92,7.9,7.33,8.34,1.9,11.32,-0.99,2.16,694,4.15
+Horas por semana,16707,46.48,18.73,48,36,56,1,148,0.45,0.76,447,2.68

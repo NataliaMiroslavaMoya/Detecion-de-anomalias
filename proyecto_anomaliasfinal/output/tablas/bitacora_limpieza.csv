@@ -1,0 +1,9 @@
+paso,descripcion,filas_antes,filas_despues,filas_removidas,columnas
+P1,Carga del archivo original persona.csv,39497,39497,0,275
+P2,Selección de las 12 variables de interés (de 275),39497,39497,0,12
+P3,Eliminación de duplicados (encontrados: 0),39497,39497,0,12
+P4a,"Solo personas ocupadas (condact = 1): 19,479",39497,19479,20018,12
+P4b,Solo ocupadas que declararon ingreso laboral (ylab no vacío),19479,16709,2770,12
+P5,Eliminación de filas con faltantes (0 valores),16709,16709,0,12
+P6,"Eliminación de valores imposibles (>168 h/semana, horas <= 0 o ingreso <= 0: 2)",16709,16707,2,12
+P7,"Creación de log_ylab, ingreso_hora y etiquetas legibles",16707,16707,0,17

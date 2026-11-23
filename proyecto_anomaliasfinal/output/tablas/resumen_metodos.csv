@@ -1,0 +1,6 @@
+metodo,marcadas,porcentaje,umbral
+GMM,502,3,8.878
+LOF,502,3,1.314
+Mahalanobis robusta (MCD),502,3,4.395
+Consenso (>= 2 métodos),328,1.96,NA
+Los 3 métodos a la vez,110,0.66,NA

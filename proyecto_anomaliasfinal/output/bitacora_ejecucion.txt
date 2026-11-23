@@ -1,0 +1,36 @@
+BITÁCORA DE EJECUCIÓN - Detección de anomalías en el mercado laboral de Bolivia
+Inicio: 2026-11-22 22:42:33
+==============================================================================
+[22:42:33] Parámetros: semilla=2026 | contaminación=3% | GMM G=1:9 | LOF k=30 | MCD alpha=0.75 
+[22:42:33] === 1. PREPROCESAMIENTO === 
+[22:42:36] [P1] Carga del archivo original persona.csv -> 39,497 filas (0 removidas), 275 columnas 
+[22:42:36] [P2] Selección de las 12 variables de interés (de 275) -> 39,497 filas (0 removidas), 12 columnas 
+[22:42:36] [P3] Eliminación de duplicados (encontrados: 0) -> 39,497 filas (0 removidas), 12 columnas 
+[22:42:36] [P4a] Solo personas ocupadas (condact = 1): 19,479 -> 19,479 filas (20,018 removidas), 12 columnas 
+[22:42:36] [P4b] Solo ocupadas que declararon ingreso laboral (ylab no vacío) -> 16,709 filas (2,770 removidas), 12 columnas 
+[22:42:36] Faltantes por variable del modelo: edad=0, aestudio=0, ylab=0, tothrs=0 
+[22:42:36] [P5] Eliminación de filas con faltantes (0 valores) -> 16,709 filas (0 removidas), 12 columnas 
+[22:42:36] [P6] Eliminación de valores imposibles (>168 h/semana, horas <= 0 o ingreso <= 0: 2) -> 16,707 filas (2 removidas), 12 columnas 
+[22:42:36] [P7] Creación de log_ylab, ingreso_hora y etiquetas legibles -> 16,707 filas (0 removidas), 17 columnas 
+[22:42:36] Población de estudio final: 16,707 personas, 4 variables en el modelo 
+[22:42:36] === 2. ANÁLISIS EXPLORATORIO === 
+[22:42:39] === 3. GMM === 
+[22:43:34] GMM listo en 55 s | modelo VEV con 9 componentes | BIC = -163255 
+[22:43:35] === 4. LOF === 
+[22:43:37] LOF listo para k = 10, 20, 30, 50, 100 en 2 s 
+[22:43:37] === 5. MAHALANOBIS ROBUSTA (MCD) === 
+[22:43:37] MCD listo en 0 s 
+[22:43:38] === 6. COMPARACIÓN === 
+[22:43:38] Análisis de sensibilidad... 
+[22:43:47] === 7. INTERPRETACIÓN === 
+[22:43:49] === 8. EXPORTACIÓN === 
+[22:43:49] ------------------------------------------------------------ 
+[22:43:49] RESUMEN FINAL 
+[22:43:49] Personas analizadas: 16,707 
+[22:43:49] GMM: VEV con 9 componentes 
+[22:43:49] Marcadas por método (3%): GMM=502 LOF=502 MCD=502 
+[22:43:49] Anomalías de consenso (>= 2 métodos): 328 (1.96%) 
+[22:43:49] Marcadas por los 3 métodos: 110 
+[22:43:49] Rural: 4.15% | Urbana: 1.36% 
+[22:43:49] Figuras generadas: 31 | Tablas: 26 
+[22:43:49] Tiempo total: 1.3 min 

@@ -1,0 +1,5 @@
+variable,PC1,PC2,PC3,PC4
+Edad (años),-0.488,0.317,-0.761,-0.286
+Años de estudio,0.661,-0.189,-0.246,-0.683
+Ingreso laboral (log),0.567,0.417,-0.408,0.581
+Horas por semana,0.052,0.831,0.44,-0.338

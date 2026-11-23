@@ -1,0 +1,9 @@
+Var1,metodo,Edad (años),Años de estudio,Ingreso laboral (log),Horas por semana
+Edad (años),Pearson,1,-0.349,-0.117,0.034
+Años de estudio,Pearson,-0.349,1,0.416,-0.108
+Ingreso laboral (log),Pearson,-0.117,0.416,1,0.212
+Horas por semana,Pearson,0.034,-0.108,0.212,1
+Edad (años),Spearman,1,-0.284,-0.013,0.037
+Años de estudio,Spearman,-0.284,1,0.402,-0.15
+Ingreso laboral (log),Spearman,-0.013,0.402,1,0.181
+Horas por semana,Spearman,0.037,-0.15,0.181,1

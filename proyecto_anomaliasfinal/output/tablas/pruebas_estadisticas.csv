@@ -1,0 +1,4 @@
+comparacion,prueba,p_valor,conclusion
+Urbana vs Rural,Prueba de proporciones,2.13e-26,Diferencia significativa (p < 0.05)
+Hombre vs Mujer,Prueba de proporciones,0.902,Sin evidencia de diferencia
+Entre los 9 departamentos,Chi-cuadrado de independencia,8.45e-13,Diferencia significativa (p < 0.05)

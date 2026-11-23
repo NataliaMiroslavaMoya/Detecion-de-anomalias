@@ -1,0 +1,7 @@
+decision,justificacion
+No eliminar valores extremos,Son justamente las posibles anomalías; quitarlos antes de detectar sería circular.
+Usar log(ingreso),El ingreso tiene una cola muy larga a la derecha; el logaritmo estabiliza la escala y evita que 2-3 personas dominen las distancias.
+Estandarizar las 4 variables (z-score),"Edad, años, log-ingreso y horas están en escalas distintas; sin estandarizar, la variable de mayor escala pesaría más."
+Filtrar ocupados con ingreso,Sin ingreso declarado no se puede evaluar el perfil económico de la persona.
+Eliminar solo imposibles,"Más de 168 horas/semana, horas <= 0 o ingreso <= 0 no pueden ser reales."
+ingreso_hora fuera del modelo,Se calcula solo para interpretar; ya depende de ingreso y horas y duplicaría información.

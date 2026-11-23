@@ -1,0 +1,8 @@
+combo,n_metodos,n
+LOF,1,291
+MCD,1,270
+GMM,1,179
+GMM + MCD,2,117
+GMM + LOF + MCD,3,110
+GMM + LOF,2,96
+LOF + MCD,2,5

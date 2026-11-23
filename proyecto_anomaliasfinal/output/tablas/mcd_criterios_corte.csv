@@ -1,0 +1,6 @@
+criterio,corte,marcadas,porcentaje
+Clásica > chi2 (97.5%),3.338,671,4.02
+Robusta > chi2 (97.5%),3.338,1670,10
+Clásica > chi2 (99.9%),4.297,130,0.78
+Robusta > chi2 (99.9%),4.297,551,3.3
+"Robusta, 3% con mayor distancia (usado en el proyecto)",4.395,502,3

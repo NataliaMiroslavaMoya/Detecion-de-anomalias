@@ -1,0 +1,8 @@
+escenario,marcadas_por_metodo,consenso,los_tres_a_la_vez,jaccard
+Contaminación 1%,168,103,28,NA
+Contaminación 3%,502,328,110,NA
+Contaminación 5%,836,566,204,NA
+GMM 9 comp. vs GMM 6 comp. (Jaccard),502,NA,NA,0.557
+LOF k=30 vs k=10 (Jaccard),502,NA,NA,0.236
+LOF k=30 vs k=100 (Jaccard),502,NA,NA,0.476
+MCD alpha=0.75 vs alpha=0.5 (Jaccard),502,NA,NA,0.777
