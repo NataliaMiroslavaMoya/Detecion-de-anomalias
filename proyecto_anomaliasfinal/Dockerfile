@@ -12,7 +12,10 @@ RUN apt-get update && apt-get install -y \
     libpng-dev \
     && rm -rf /var/lib/apt/lists/*
 
-RUN R -e "install.packages(c('shiny', 'bslib', 'readr', 'dplyr', 'ggplot2', 'plotly', 'DT', 'scales'), repos='https://cloud.r-project.org')"
+RUN R -e "install.packages('shiny', repos='https://cloud.r-project.org', dependencies=TRUE)" \
+    && R -e "stopifnot(requireNamespace('shiny', quietly=TRUE))"
+
+RUN R -e "install.packages(c('bslib','readr','dplyr','ggplot2','plotly','DT','scales'), repos='https://cloud.r-project.org')"
 
 COPY . /app
 
