@@ -10,12 +10,12 @@ RUN apt-get update && apt-get install -y \
     libfontconfig1-dev \
     libfreetype6-dev \
     libpng-dev \
+    libuv1-dev \
     && rm -rf /var/lib/apt/lists/*
 
-RUN R -e "install.packages('shiny', repos='https://cloud.r-project.org', dependencies=TRUE)" \
-    && R -e "stopifnot(requireNamespace('shiny', quietly=TRUE))"
+RUN R -e "options(repos=c(CRAN='https://cloud.r-project.org')); install.packages('shiny', dependencies=NA); if (!requireNamespace('shiny', quietly=TRUE)) stop('Shiny no se pudo instalar')"
 
-RUN R -e "install.packages(c('bslib','readr','dplyr','ggplot2','plotly','DT','scales'), repos='https://cloud.r-project.org')"
+RUN R -e "options(repos=c(CRAN='https://cloud.r-project.org')); install.packages(c('bslib','readr','dplyr','ggplot2','plotly','DT','scales'))"
 
 COPY . /app
 
