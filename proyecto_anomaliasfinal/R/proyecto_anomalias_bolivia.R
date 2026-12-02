@@ -1042,4 +1042,3 @@ output$galeria_figuras <- renderUI({
 # ==========================================================
 
 shinyApp(ui, server)
-
