@@ -5,7 +5,7 @@
 <p align="center">
   <strong>Un proyecto de análisis de datos y aprendizaje automático no supervisado para identificar patrones laborales atípicos en Bolivia.</strong>
 </p>
-
+LINK DEL DASHBOARD:   https://detecion-de-anomalias.onrender.com/ 
 ---
 
 ## 📌 Descripción del proyecto
