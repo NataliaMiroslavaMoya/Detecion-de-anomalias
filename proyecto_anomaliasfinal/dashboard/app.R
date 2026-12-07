@@ -119,11 +119,6 @@ tema <- theme_minimal(base_size = 13) +
     panel.grid.minor = element_blank()
   )
 
-
-# ==========================================================
-# INTERFAZ
-# ==========================================================
-
 ui <- page_navbar(
 
   title = "Anomalías laborales en Bolivia",
