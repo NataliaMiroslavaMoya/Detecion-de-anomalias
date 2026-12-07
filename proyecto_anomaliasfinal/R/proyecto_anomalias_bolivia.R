@@ -1,12 +1,4 @@
 
-# =====================================================================
-# Dashboard: Anomalías en el mercado laboral de Bolivia
-# Lee "resultados_anomalias.csv" (lo genera R/02_deteccion_anomalias.R).
-#
-# Cómo abrirlo: en RStudio abrir este archivo y presionar "Run App",
-# o desde la carpeta del proyecto ejecutar: shiny::runApp("dashboard")
-# =====================================================================
-
 paquetes <- c("shiny", "bslib", "readr", "dplyr", "ggplot2",
               "plotly", "DT", "scales")
 
